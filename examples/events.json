@@ -1,0 +1,19 @@
+[
+  { "event": "page_view" },
+  {
+    "event": "purchase",
+    "ecommerce": { "transaction_id": "1001", "value": 59.98, "currency": "USD", "items": [{ "item_id": "soap", "price": 29.99, "quantity": 2 }] }
+  },
+  {
+    "event": "purchase",
+    "ecommerce": { "transaction_id": "1001", "value": 59.98, "currency": "USD", "items": [{ "item_id": "soap", "price": 29.99, "quantity": 2 }] }
+  },
+  {
+    "event": "purchase",
+    "ecommerce": { "transaction_id": "1002", "value": "1,200.00", "currency": "USD" }
+  },
+  {
+    "event": "purchase",
+    "ecommerce": { "transaction_id": "1003", "value": 80, "items": [{ "item_id": "oil", "price": 25, "quantity": 2 }] }
+  }
+]
